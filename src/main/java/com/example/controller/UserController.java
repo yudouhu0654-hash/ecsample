@@ -36,4 +36,5 @@ public class UserController {
 		model.addAttribute("form", form);
 		return "user/result";
 	}
+
 }
